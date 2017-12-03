@@ -7,3 +7,19 @@ On client side:
 ```
 
 
+On Publish:
+```
+ $(function () {
+
+            let hubUrl = 'http://localhost:5000/reportsPublisher';
+            let httpConnection = new signalR.HttpConnection(hubUrl);
+            let hubConnection = new signalR.HubConnection(httpConnection);
+
+            $("#publishReport").click(function () {
+                hubConnection.invoke('PublishReport', $('#reportName').val());
+            });
+
+            hubConnection.start();
+
+        });
+```
