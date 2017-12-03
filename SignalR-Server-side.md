@@ -63,7 +63,7 @@ namespace signalr_chat
 
 **_services.AddSignalR_**
 
-**app.UseSignalR_**: add the routes and the service used. **Name is important!!!**, will be used by the client.
+**_app.UseSignalR_**: add the routes and the service used. **Name is important!!!**, will be used by the client.
 
 ```
 app.UseSignalR(routes =>  // <-- SignalR
