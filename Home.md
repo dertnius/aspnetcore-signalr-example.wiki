@@ -1,6 +1,10 @@
 Welcome to the aspnetcore-signalr-example wiki!
 
-About Server:
+# About Server:
+[SignalR-Server side](https://github.com/dertnius/aspnetcore-signalr-example/wiki/SignalR-Client-side)
 
-About Client:
+***
 
+
+# About Client:
+[SignalR-Server side](https://github.com/dertnius/aspnetcore-signalr-example/wiki/SignalR-Client-side)
