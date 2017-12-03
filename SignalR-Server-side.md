@@ -15,15 +15,6 @@ Welcome to the aspnetcore-signalr-example wiki!
 
 **1) Changes on `startup.cs`**
 
-## Adding Signal with Cors.
-
-**_services.AddCors_**:
-[About CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
-
-**_services.AddSignalR_**
-
-***
-
 1) `On Startup.cs`
 
 ```
@@ -63,6 +54,24 @@ namespace signalr_chat
 }
 ```
 
+***
+
+## Adding Signal with Cors.
+
+**_services.AddCors_**:
+[About CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
+
+**_services.AddSignalR_**
+
+**app.UseSignalR_**: add the routes and the service used. **Name is important!!!**, will be used by the client.
+
+```
+app.UseSignalR(routes =>  // <-- SignalR
+    {
+         routes.MapHub<ReportsPublisher>("reportsPublisher");
+    });
+```
+***
 
 
 
