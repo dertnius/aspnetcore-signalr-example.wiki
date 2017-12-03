@@ -2,7 +2,7 @@ Welcome to the aspnetcore-signalr-example wiki!
 
 ## aspnetcore 2.0 project using alpha version of signalr
 
-`<Project Sdk="Microsoft.NET.Sdk.Web">
+<Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
     <TargetFramework>netcoreapp2.0</TargetFramework>
   </PropertyGroup>
@@ -10,5 +10,5 @@ Welcome to the aspnetcore-signalr-example wiki!
     <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.0.0-alpha1-final" />
     <PackageReference Include="Microsoft.AspNetCore.All" Version="2.0.0" />
   </ItemGroup>
-</Project>`
+</Project>
 
