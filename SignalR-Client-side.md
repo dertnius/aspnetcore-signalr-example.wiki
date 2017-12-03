@@ -7,7 +7,7 @@ On client side:
 ```
 
 
-On Publish:
+### On Publish:
 ```
  $(function () {
 
@@ -22,4 +22,24 @@ On Publish:
             hubConnection.start();
 
         });
+```
+
+### On Subscribe:
+
+```
+    $(function () {
+
+            let hubUrl = 'http://localhost:5000/reportsPublisher';
+            let httpConnection = new signalR.HttpConnection(hubUrl);
+            let hubConnection = new signalR.HubConnection(httpConnection);
+            
+            hubConnection.on('OnReportPublished', data => {
+                $('#reports').append($('<li>').text(data));
+            });
+
+            hubConnection.start();
+
+        });
+
+
 ```
